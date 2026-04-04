@@ -1,0 +1,42 @@
+name: nlp-portfolio
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+# Python version
+  - python=3.10
+# Core data science
+  - pip
+  - pip:
+# Data handling
+    - pandas>=2.2.0
+    - numpy>=1.26.0
+# NLP core
+    - nltk>=3.8.1
+    - spacy>=3.7.4
+    - gensim>=4.3.2          # LDA Topic Modeling + CoherenceModel
+# Vectorization
+    - scikit-learn>=1.4.0    # TF-IDF, CountVectorizer, NMF
+# Topic Modeling & Coherence Score
+    - pyldavis>=3.4.1        # LDA Visualisierung
+# Transformers / Embeddings
+    - sentence-transformers>=2.6.1  # SBERT Embeddings fuer BERTopic
+    - bertopic>=0.16.0              # BERTopic (UMAP + HDBSCAN + BERT)
+    - umap-learn>=0.5.3
+    - hdbscan>=0.8.29
+# Visualization
+    - matplotlib>=3.8.0
+    - seaborn>=0.13.0
+    - wordcloud>=1.9.3
+    - plotly>=5.18.0
+    - https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+# Storage
+    - pyarrow>=15.0.0        # Parquet Lesen/Schreiben
+# Utilities
+    - tqdm>=4.66.0
+    - python-dotenv>=1.0.0
+    - jupyter>=1.0.0
+    - ipykernel>=6.29.0
+# Code quality
+    - black>=24.0.0
+    - flake8>=7.0.0
