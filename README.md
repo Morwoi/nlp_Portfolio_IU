@@ -111,4 +111,4 @@ Die Notebooks müssen **in Reihenfolge** ausgeführt werden:
 | Validierung | Coherence Score C\_v · NMI vs. Produktkategorien | gensim, scikit-learn |
 | Visualisierung | pyLDAvis, BERTopic Barchart, Word Clouds | pyLDAvis, bertopic, matplotlib |
 
-**Python-Version:** 3.12 · **Datensatzgröße:** ~2,5 Mio. Rohdaten → 645.588 bereinigte Texte
+**Python-Version:** 3.10 · **Datensatzgröße:** ~2,5 Mio. Rohdaten → 645.588 bereinigte Texte
